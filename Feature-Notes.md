@@ -9,3 +9,4 @@
 * Need to have an authentication and authorization strategy sooner than later. eg: Auth to dashboard but also API access. Is a Host being enabled enough? Or should a host have specific permissions assigned? Also, how to prevent Host spoofing? 
 * There should be log expiration settings. Possibly a stock plugin with configuration for this. 
 * GlobalConfiguration should have 'system' configurations that cannot be deleted. Update the model to support this.
+* Use a status icon for job history instead of coloring whole row.
