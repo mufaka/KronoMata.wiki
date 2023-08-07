@@ -14,7 +14,7 @@ You can add additional parameters to the loadParams by overriding the prototype.
 		}
 	}
 
-Note that the property value can actually be a function call. For my purpose, I wanted to add a status filter.
+Note that the property value can actually be a function call. For my purpose, I wanted to add a dynamic status filter.
 
 	var _status = -1;
 
