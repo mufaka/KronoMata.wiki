@@ -21,4 +21,4 @@
 ### Technical Debt
 * Additional scheduling test cases
 * Additional error handling / bullet proofing agent
-* Revisit nullable HostId on ScheduledJob for running a plugin on all Agents. Should this be allowed?
+* Revisit nullable HostId on ScheduledJob for running a plugin on all Agents. Should this be allowed versus having a selectable host list that includes an All Hosts option?
