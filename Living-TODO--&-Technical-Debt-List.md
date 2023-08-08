@@ -1,7 +1,6 @@
 ### TODO for Alpha Release
 * ~~Display duration for JobHistory~~
-* Only show detail for JobHistory when row clicked
-* Add ability to flag and review individual job histories
+* ~~Only show detail for JobHistory when row clicked~~
 * Api endpoint for serving package file to agents
 * Configuration for endpoint root URL
 * Logging configuration in prototype
