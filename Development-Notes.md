@@ -1,5 +1,3 @@
-### PeriodicTimer
-### WebApi Binary Transfer
 ### jsGrid Custom Load Parameters
 You can add additional parameters to the loadParams by overriding the prototype. pageIndex and pageSize are standard but in this example, status is added:
 
