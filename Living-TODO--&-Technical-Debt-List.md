@@ -1,5 +1,6 @@
 ### TODO for Alpha Release
 * Display Completion Time and calculated duration for JobHistory
+* Only show detail for JobHistory when row clicked
 * Api endpoint for serving package file to agents
 * Configuration for endpoint root URL
 * Logging configuration in prototype
