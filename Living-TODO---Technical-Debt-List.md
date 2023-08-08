@@ -1,0 +1,19 @@
+### TODO for Alpha Release
+* Display Completion Time and calculated duration for JobHistory
+* Api endpoint for serving package file to agents
+* Configuration for endpoint root URL
+* Logging configuration in prototype
+* Host admin; including approval queue for new hosts
+* ScheduledJob admin
+* Plugins admin including package upload
+* Agent executable
+* Implement a caching Data Store
+* Implement an in memory Data Store and see if it can be persisted when shutting down ... or just use Sqlite.
+* Implement a JobHistory expiration / truncation plugin with configurable days
+* Docker configuration
+* Documentation for Installation and Administration
+
+### Technical Debt
+* Additional scheduling test cases
+* Additional error handling / bullet proofing agent
+* Revisit nullable HostId on ScheduledJob for running a plugin on all Agents. Should this be allowed?
