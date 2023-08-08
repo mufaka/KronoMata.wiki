@@ -14,6 +14,10 @@
 * Docker configuration to run web app and local agent
 * Documentation for Installation and Administration
 
+### TODO for Beta Release
+* Authentication for web app
+* API Key protection for agents (allow local host to run agent without key)
+
 ### Technical Debt
 * Additional scheduling test cases
 * Additional error handling / bullet proofing agent
