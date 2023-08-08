@@ -10,7 +10,8 @@
 * Implement a caching Data Store
 * Implement an in memory Data Store and see if it can be persisted when shutting down ... or just use Sqlite.
 * Implement a JobHistory expiration / truncation plugin with configurable days
-* Docker configuration
+* Implement some useful stock plugins (like calling endpoints on a schedule)
+* Docker configuration to run web app and local agent
 * Documentation for Installation and Administration
 
 ### Technical Debt
