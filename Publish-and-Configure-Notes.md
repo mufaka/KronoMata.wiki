@@ -1,4 +1,4 @@
-### Web App
+## Web App
 
 To publish a standalone executable from the command line in the root folder of the web project:
 
