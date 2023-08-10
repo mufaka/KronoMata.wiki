@@ -2,8 +2,8 @@
 * ~~Display duration for JobHistory~~
 * ~~Only show detail for JobHistory when row clicked~~
 * Api endpoint for serving package file to agents
-* Configuration for endpoint root URL
-* Logging configuration in prototype
+* ~~Configuration for endpoint root URL~~
+* ~~Logging configuration in prototype~~
 * Host admin; including approval queue for new hosts
 * ScheduledJob admin
 * Plugins admin including package upload
@@ -18,6 +18,7 @@
 ### TODO for Beta Release
 * Authentication for web app
 * API Key protection for agents (allow local host to run agent without key)
+* Version API root (/api/v1/xxxx)
 
 ### Technical Debt
 * Additional scheduling test cases
