@@ -19,7 +19,7 @@
 * Authentication for web app
 * API Key protection for agents (allow local host to run agent without key)
 * Version API root (/api/v1/xxxx)
-* Dropzone form submission needs to provide feedback in the event of failure.
+* ~~Dropzone form submission needs to provide feedback in the event of failure.~~
 
 ### Technical Debt
 * Additional scheduling test cases
