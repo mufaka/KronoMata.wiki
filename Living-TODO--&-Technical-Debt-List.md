@@ -26,4 +26,5 @@
 * Additional error handling / bullet proofing agent
 * Revisit nullable HostId on ScheduledJob for running a plugin on all Agents. Should this be allowed versus having a selectable host list that includes an All Hosts option?
 * Delete for Package? Cascading delete with warning vs Cascading disable. What about the file system?
-* Ensure all Controller methods, including data only, have exception handling and logging.
+* ~~Ensure all Controller methods, including data only, have exception handling and logging.~~
+* Cleanup up warning messages.
