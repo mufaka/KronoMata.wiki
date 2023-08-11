@@ -6,7 +6,7 @@
 * ~~Logging configuration in prototype~~
 * Host admin; including approval queue for new hosts
 * ScheduledJob admin
-* Plugins admin including package upload
+* ~~Plugins admin including package upload~~
 * Agent executable
 * Implement a caching Data Store
 * Implement an in memory Data Store and see if it can be persisted when shutting down ... or just use Sqlite.
