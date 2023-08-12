@@ -28,3 +28,4 @@
 * Delete for Package? Cascading delete with warning vs Cascading disable. What about the file system?
 * ~~Ensure all Controller methods, including data only, have exception handling and logging.~~
 * Cleanup up warning messages.
+* UI cleanup for mobile viewing; jsGrid and jQuery UI modal are not responsive as well as some card layouts.
