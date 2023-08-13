@@ -12,8 +12,6 @@
 * Implement an in memory Data Store and see if it can be persisted when shutting down ... or just use Sqlite.
 * Implement a JobHistory expiration / truncation plugin with configurable days
 * Implement some useful stock plugins (like calling endpoints on a schedule)
-* Docker configuration to run web app and local agent
-* Podman configuration?
 * Documentation for Installation and Administration
 
 ### TODO for Beta Release
@@ -21,6 +19,8 @@
 * API Key protection for agents (allow local host to run agent without key)
 * Version API root (/api/v1/xxxx)
 * ~~Dropzone form submission needs to provide feedback in the event of failure.~~
+* Docker configuration to run web app and local agent
+* Podman configuration?
 
 ### Technical Debt
 * Additional scheduling test cases
