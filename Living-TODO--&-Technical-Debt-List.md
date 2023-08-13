@@ -11,7 +11,7 @@
 * Implement a caching Data Store
 * Implement an in memory Data Store and see if it can be persisted when shutting down ... or just use Sqlite.
 * Implement a JobHistory expiration / truncation plugin with configurable days
-* Implement some useful stock plugins (like calling endpoints on a schedule)
+* Implement some useful stock plugins (like calling endpoints, system information)
 * Documentation for Installation and Administration
 
 ### TODO for Beta Release
