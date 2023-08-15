@@ -31,3 +31,4 @@
 * ~~Ensure all Controller methods, including data only, have exception handling and logging.~~
 * ~~Cleanup up warning messages.~~
 * UI cleanup for mobile viewing; jsGrid and jQuery UI modal are not responsive as well as some card layouts.
+* select2 drop downs have some 'ugly' logic for setting selected options and DaysOfWeek data for options is inline in razor for ScheduledJob save.
