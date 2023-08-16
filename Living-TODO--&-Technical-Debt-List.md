@@ -18,6 +18,7 @@
 * Authentication for web app
 * API Key protection for agents (allow local host to run agent without key)
 * Version API root (/api/v1/xxxx)
+* Run now option for ScheduledJobs? 
 * ~~Dropzone form submission needs to provide feedback in the event of failure.~~
 * Docker configuration to run web app and local agent
 * Podman configuration?
