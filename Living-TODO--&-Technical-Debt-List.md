@@ -7,6 +7,7 @@
 * ~~Logging configuration in prototype~~
 * ~~Host admin; including approval queue for new hosts~~
 * ~~ScheduledJob admin~~
+* ScheduledJob configuration admin
 * ~~Plugins admin including package upload~~
 * Agent executable
 * Implement a caching Data Store
