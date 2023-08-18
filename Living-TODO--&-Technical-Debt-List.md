@@ -24,6 +24,7 @@
 * ~~Dropzone form submission needs to provide feedback in the event of failure.~~
 * Docker configuration to run web app and local agent
 * Podman configuration?
+* Capture agents last request for jobs in order to determine their online status. Show a different color in hosts view when they are offline.
 
 ### Technical Debt
 * Additional scheduling test cases
