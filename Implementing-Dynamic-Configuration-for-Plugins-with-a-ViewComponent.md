@@ -104,3 +104,51 @@ The ViewComponent then passes a model to the Component UI as demonstrated in [Co
 		</div>
 	</div>
 
+### A Note on Element Names
+Because the form elements are defined dynamically, it is important to have a naming convention for the elements. The [JobConfigViewModel](https://github.com/mufaka/KronoMata/blob/master/KronoMata.Web/Models/JobConfigViewModel.cs) provides a ControlId property that enforces a chosen convention that allows form submission and validation code to identify the relevant PluginConfiguration and ConfigurationValue objects for the submitted value.
+
+	public string ControlId
+	{
+		get
+		{
+			var prefix = PluginConfiguration.DataType == Public.ConfigurationDataType.Boolean ? "configcheck-" : "config-";
+
+			return $"{prefix}{PluginConfiguration.Id}-{ConfigurationValue.Id}";
+		}
+	}
+
+** _Checkboxes are prefixed differently in order to correctly handle the on/off values that serializing a form provides._
+
+### A Note on Deferred JavaScript execution
+JavaScript is an interpreted language and will also be run inline with where it is placed in HTML. As such, variable and function definitions must be declared before you use them. For example, code that uses jQuery can only appear after the jQuery library is loaded. 
+
+It is also [best practice](https://developer.yahoo.com/performance/rules.html) to place scripts at the bottom of the HTML page.
+
+Given these constraints, dynamic html generation, and a desire to provide a better UI experience, a slight compromise was made. [Configure.cshtml](https://github.com/mufaka/KronoMata/blob/master/KronoMata.Web/Views/ScheduledJob/Configure.cshtml) allows the Component UI Views to queue anonymous functions to be run after the full page is loaded.
+
+The following is rendered before the ViewComponent is invoked.
+
+	<script type="text/javascript">
+		var initFunctions = [];
+	</script>
+
+And the following is included afterwards.
+
+	$(function () {
+		initFunctions.forEach((initFunction) => {
+			initFunction.call();
+		});
+	});
+
+[ConfigDateTime.cshtml](https://github.com/mufaka/KronoMata/blob/master/KronoMata.Web/Views/Shared/Components/JobConfig/ConfigDateTime.cshtml) provides a working example where a DateTime picker is used.
+
+	<script type="text/javascript">
+		if (initFunctions) {
+			initFunctions.push(() => {
+				$('#@groupId').datetimepicker({ icons: { time: 'far fa-clock' }, sideBySide: true });
+			});
+		}
+	</script>
+
+
+
