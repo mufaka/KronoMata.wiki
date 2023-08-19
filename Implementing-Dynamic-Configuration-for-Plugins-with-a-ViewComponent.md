@@ -83,10 +83,12 @@ It is important to understand that ViewComponents are analogous to Controllers a
 		var pluginConfiguration = _dataStoreProvider.PluginConfigurationDataStore.GetById(configurationValue.PluginConfigurationId);
 		var model = new JobConfigViewModel(pluginConfiguration, configurationValue);
 
-		...
+		... (view the source to see how the Component UI view to use is specified)
+
+		return View(view, model);
 	}
 
-The ViewComponent then passes a model to the Component UI as demonstrated in [ConfigTextArea.cshtml](https://github.com/mufaka/KronoMata/blob/master/KronoMata.Web/Views/Shared/Components/JobConfig/ConfigTextArea.cshtml).
+The ViewComponent passes a model to the Component UI as demonstrated in [ConfigTextArea.cshtml](https://github.com/mufaka/KronoMata/blob/master/KronoMata.Web/Views/Shared/Components/JobConfig/ConfigTextArea.cshtml).
 
 	@model KronoMata.Web.Models.JobConfigViewModel
 
