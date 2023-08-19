@@ -39,3 +39,6 @@ Administrators can then provide the configuration values when they schedule jobs
 
 ** _Additional parameters added for demonstration_
 ![image](https://github.com/mufaka/KronoMata/assets/8632538/954d827e-16f3-400d-881f-a3de3fe50733)
+
+## Data Model
+KronoMata allows for defining configuration values per scheduled job. In order to do so, the data model separates the configuration parameters ([PluginConfiguration](https://github.com/mufaka/KronoMata/blob/master/KronoMata.Model/PluginConfiguration.cs)) and configuration values ([ConfigurationValue](https://github.com/mufaka/KronoMata/blob/master/KronoMata.Model/ConfigurationValue.cs)).
