@@ -42,3 +42,65 @@ Administrators can then provide the configuration values when they schedule jobs
 
 ## Data Model
 KronoMata allows for defining configuration values per scheduled job. In order to do so, the data model separates the configuration parameters ([PluginConfiguration](https://github.com/mufaka/KronoMata/blob/master/KronoMata.Model/PluginConfiguration.cs)) and configuration values ([ConfigurationValue](https://github.com/mufaka/KronoMata/blob/master/KronoMata.Model/ConfigurationValue.cs)).
+
+![image](https://github.com/mufaka/KronoMata/assets/8632538/5192dc2b-2c96-4a04-9a3d-0cec9c86455c)
+
+As with anything, flexibility creates complexity. [ViewComponents](https://learn.microsoft.com/en-us/aspnet/core/mvc/views/view-components?view=aspnetcore-6.0) help simplify the implementation.
+
+## Displaying Configuration Elements
+With the help of a ViewComponent, the above form is rendered entirely with the following 7 lines of code in [Configure.cshtml](https://github.com/mufaka/KronoMata/blob/master/KronoMata.Web/Views/ScheduledJob/Configure.cshtml)
+
+	<form action="@Url.Action("SaveConfiguration", "ScheduledJob")" method="post" class="jobconfig-form">
+		<input type="hidden" name="scheduledjob-id" value="@Model.ScheduledJob.Id" />
+		@for (int x = 0; x < Model.ConfigurationValues.Count; x++)
+		{
+			@await Component.InvokeAsync("JobConfig", new { configurationValue = Model.ConfigurationValues[x] })
+		}
+	</form>
+
+The [ScheduledJobController](https://github.com/mufaka/KronoMata/blob/master/KronoMata.Web/Controllers/ScheduledJobController.cs) takes care to ensure that there is a ConfigurationValue provided for each corresponding PluginConfiguration whether there is a persisted version or not.
+
+## Setting up the ViewComponent
+![image](https://github.com/mufaka/KronoMata/assets/8632538/79ad533a-5678-467b-964b-1438b8652ce5)
+
+There are some rules for where ViewComponent files reside:
+
+1. Component UI (Razor Views) must be placed in a folder under Shared named Components. Subdirectories are allowed but if they don't exist under /Shared/Components then the runtime will not find them.
+2. The [ViewComponent](https://learn.microsoft.com/en-us/aspnet/core/mvc/views/view-components?view=aspnetcore-6.0) implementation can reside anywhere. They are resolved using naming convention or attributes. 
+
+## ViewComponent Data
+It is important to understand that ViewComponents are analogous to Controllers and the Component UI is analogous to Views. The ViewComponent can receive parameters at invocation time but also allows for dependency injection as demonstrated in the [JobConfigViewComponent](https://github.com/mufaka/KronoMata/blob/master/KronoMata.Web/ViewComponents/JobConfigViewComponent.cs).
+
+	private readonly IDataStoreProvider _dataStoreProvider;
+
+	public JobConfigViewComponent(IDataStoreProvider dataStoreProvider)
+	{
+		_dataStoreProvider = dataStoreProvider;
+	}
+
+	public IViewComponentResult Invoke(ConfigurationValue configurationValue)
+	{
+		var pluginConfiguration = _dataStoreProvider.PluginConfigurationDataStore.GetById(configurationValue.PluginConfigurationId);
+		var model = new JobConfigViewModel(pluginConfiguration, configurationValue);
+
+		...
+	}
+
+The ViewComponent then passes a model to the Component UI as demonstrated in [ConfigTextArea.cshtml](https://github.com/mufaka/KronoMata/blob/master/KronoMata.Web/Views/Shared/Components/JobConfig/ConfigTextArea.cshtml).
+
+	@model KronoMata.Web.Models.JobConfigViewModel
+
+	<div class="row">
+		<div class="col-sm-12">
+			<div class="form-group">
+				@if (Model.PluginConfiguration.IsRequired)
+				{
+					<i class="fa fa-asterisk"></i>
+				}
+				<label>@Model.PluginConfiguration.Name</label>
+				<textarea class="form-control" rows="3" name="@Model.ControlId" id="@Model.ControlId">@Model.ConfigurationValue.Value</textarea>
+				<i>@Model.PluginConfiguration.Description</i>
+			</div>
+		</div>
+	</div>
+
