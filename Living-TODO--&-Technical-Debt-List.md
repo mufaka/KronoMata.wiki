@@ -11,16 +11,16 @@
 * ~~Plugins admin including package upload~~
 * Agent executable
 * Implement a caching Data Store
-* Implement an in memory Data Store and see if it can be persisted when shutting down ... or just use Sqlite.
+* ~~Implement an in memory Data Store and see if it can be persisted when shutting down ... or just use Sqlite.~~
 * Implement a JobHistory expiration / truncation plugin with configurable days
-* Implement some useful stock plugins (like calling endpoints, system information)
-* Documentation for Installation and Administration
 
 ### TODO for Beta Release
 * Authentication for web app
 * API Key protection for agents (allow local host to run agent without key)
 * Version API root (/api/v1/xxxx)
 * Run now option for ScheduledJobs? 
+* Implement some useful stock plugins (like calling endpoints, system information)
+* Documentation for Installation and Administration
 * ~~Dropzone form submission needs to provide feedback in the event of failure.~~
 * Docker configuration to run web app and local agent
 * Podman configuration?
@@ -28,7 +28,7 @@
 
 ### Technical Debt
 * Additional scheduling test cases
-* Additional error handling / bullet proofing agent
+* ~~Additional error handling / bullet proofing agent~~
 * Revisit nullable HostId on ScheduledJob for running a plugin on all Agents. Should this be allowed versus having a selectable host list that includes an All Hosts option?
 * Delete for Package? Cascading delete with warning vs Cascading disable. What about the file system?
 * Delete for Host? Plugin? Same issue as package. Probably go the Archive route for all.
