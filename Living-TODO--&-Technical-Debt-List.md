@@ -10,7 +10,7 @@
 * ~~Plugins admin including package upload~~
 * ~~Agent executable~~
 * ~~Implement an in memory Data Store and see if it can be persisted when shutting down ... or just use Sqlite.~~
-* Api endpoint for serving package file to agents
+* ~~Api endpoint for serving package file to agents~~
 * Allow for Plugins to define default parameter values. 
 * Capture hosts last request for jobs in order to determine their online status. Show a different color in hosts view when they are offline.
 
