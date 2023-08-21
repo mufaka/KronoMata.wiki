@@ -10,13 +10,14 @@
 * ~~Plugins admin including package upload~~
 * ~~Agent executable~~
 * ~~Implement an in memory Data Store and see if it can be persisted when shutting down ... or just use Sqlite.~~
+* Use configuration value for SQLite connection string.
 * Api endpoint for serving package file to agents
-* Implement a JobHistory expiration / truncation plugin with configurable days
 * Allow for Plugins to define default parameter values. 
-* Brainstorm other potentially breaking interface features (ie: default parameter values, additional host information, run now jobs)
 
 ### TODO for Beta Release
 * ~~Dropzone form submission needs to provide feedback in the event of failure.~~
+* Brainstorm other potentially breaking interface features (ie: default parameter values, additional host information, run now jobs)
+* Implement a JobHistory expiration / truncation plugin with configurable days
 * Authentication for web app
 * API Key protection for agents (allow local host to run agent without key)
 * Version API root (/api/v1/xxxx)?
