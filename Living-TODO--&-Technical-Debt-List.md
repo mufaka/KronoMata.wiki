@@ -13,6 +13,7 @@
 * Use configuration value for SQLite connection string.
 * Api endpoint for serving package file to agents
 * Allow for Plugins to define default parameter values. 
+* Capture hosts last request for jobs in order to determine their online status. Show a different color in hosts view when they are offline.
 
 ### TODO for Beta Release
 * ~~Dropzone form submission needs to provide feedback in the event of failure.~~
@@ -27,7 +28,7 @@
 * Docker configuration to run web app and local agent
 * Podman configuration?
 * Implement a caching Data Store
-* Capture hosts last request for jobs in order to determine their online status. Show a different color in hosts view when they are offline.
+* Auto-refresh (configurable) history grid.
 
 ### Technical Debt
 * ~~Additional error handling / bullet proofing agent~~
