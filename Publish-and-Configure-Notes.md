@@ -16,7 +16,12 @@ Defining a port binding is done in the appsettings.json file with the Urls prope
 	  "Urls": "http://0.0.0.0:5002",
 	  "AllowedHosts": "*"
 	}
-## Prototype Agent
+## Agent
+
+To publish a standalone executable from the command line in the root folder of the Agent project:
+
+`dotnet publish --output "d:\KronoMata\Publish\Agent" --configuration release`
+
 An API Url must be defined in appsettings.json to connect to the web server to fetch jobs and store results.
 
 	{
