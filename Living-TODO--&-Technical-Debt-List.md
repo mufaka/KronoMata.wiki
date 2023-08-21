@@ -13,7 +13,7 @@
 * ~~Api endpoint for serving package file to agents~~
 * Allow for Plugins to define default parameter values. 
 * Capture hosts last request for jobs in order to determine their online status. Show a different color in hosts view when they are offline.
-* Brainstorm other potentially breaking interface features (eg: default parameter values, additional host information, anything that would break agent or plugin interfaces)
+* Brainstorm other potentially breaking interface features (eg: default parameter values, additional host information, admin allowed hosts, anything that would break agent or plugin interfaces)
 
 ### TODO for Beta Release
 * ~~Dropzone form submission needs to provide feedback in the event of failure.~~
@@ -29,6 +29,10 @@
 * Implement a caching Data Store
 * Auto-refresh (configurable) history grid.
 * Serilog suport? Would this allow for configuration only logging to external sinks?
+
+### TODO for beyond
+* Notifications. Agents call API to save job history, can hook there and probably should include a flag on ScheduledJob for whether or not to notify on error.
+* Additional IDataStoreProvider implementations (MySql, MS SQL, Postgres, etc)
 
 ### Technical Debt
 * ~~Additional error handling / bullet proofing agent~~
