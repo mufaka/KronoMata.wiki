@@ -13,10 +13,10 @@
 * ~~Api endpoint for serving package file to agents~~
 * Allow for Plugins to define default parameter values. 
 * Capture hosts last request for jobs in order to determine their online status. Show a different color in hosts view when they are offline.
+* Brainstorm other potentially breaking interface features (eg: default parameter values, additional host information, anything that would break agent or plugin interfaces)
 
 ### TODO for Beta Release
 * ~~Dropzone form submission needs to provide feedback in the event of failure.~~
-* Brainstorm other potentially breaking interface features (ie: default parameter values, additional host information, run now jobs)
 * Implement a JobHistory expiration / truncation plugin with configurable days
 * Authentication for web app
 * API Key protection for agents (allow local host to run agent without key)
@@ -28,6 +28,7 @@
 * Podman configuration?
 * Implement a caching Data Store
 * Auto-refresh (configurable) history grid.
+* Serilog suport? Would this allow for configuration only logging to external sinks?
 
 ### Technical Debt
 * ~~Additional error handling / bullet proofing agent~~
