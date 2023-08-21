@@ -22,7 +22,7 @@
 * API Key protection for agents (allow local host to run agent without key)
 * Version API root (/api/v1/xxxx)?
 * Run now option for ScheduledJobs? 
-* Implement some useful stock plugins (like calling endpoints, system information)
+* Implement some useful stock plugins (like calling endpoints, system health checks, file transfer, file archiving / cleanup, etc)
 * Documentation for Installation and Administration
 * Docker configuration to run web app and local agent
 * Podman configuration?
