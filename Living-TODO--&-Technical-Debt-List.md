@@ -9,22 +9,24 @@
 * ~~ScheduledJob admin~~
 * ~~ScheduledJob configuration admin~~
 * ~~Plugins admin including package upload~~
-* Agent executable
-* Implement a caching Data Store
+* ~~Agent executable~~
 * ~~Implement an in memory Data Store and see if it can be persisted when shutting down ... or just use Sqlite.~~
 * Implement a JobHistory expiration / truncation plugin with configurable days
+* Allow for Plugins to define default parameter values. 
+* Brainstorm other potentially breaking interface features (ie: default parameter values, additional host information, run now jobs)
 
 ### TODO for Beta Release
+* ~~Dropzone form submission needs to provide feedback in the event of failure.~~
 * Authentication for web app
 * API Key protection for agents (allow local host to run agent without key)
 * Version API root (/api/v1/xxxx)
 * Run now option for ScheduledJobs? 
 * Implement some useful stock plugins (like calling endpoints, system information)
 * Documentation for Installation and Administration
-* ~~Dropzone form submission needs to provide feedback in the event of failure.~~
 * Docker configuration to run web app and local agent
 * Podman configuration?
-* Capture agents last request for jobs in order to determine their online status. Show a different color in hosts view when they are offline.
+* Implement a caching Data Store
+* Capture hosts last request for jobs in order to determine their online status. Show a different color in hosts view when they are offline.
 
 ### Technical Debt
 * Additional scheduling test cases
