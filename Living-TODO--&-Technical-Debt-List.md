@@ -12,7 +12,7 @@
 * ~~Implement an in memory Data Store and see if it can be persisted when shutting down ... or just use Sqlite.~~
 * ~~Api endpoint for serving package file to agents~~
 * ~~Allow for Plugins to define default parameter values. <-- can be handled in the plugin itself, no need to be configurable.~~
-* Capture hosts last request for jobs in order to determine their online status. Show a different color in hosts view when they are offline.
+* ~~Capture hosts last request for jobs in order to determine their online status. Show a different color in hosts view when they are offline.~~
 * Brainstorm other potentially breaking interface features (eg: default parameter values, additional host information, admin allowed hosts, anything that would break agent or plugin interfaces)
 
 ### TODO for Beta Release
