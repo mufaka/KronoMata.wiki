@@ -17,6 +17,7 @@
 
 ### TODO for Beta Release
 * ~~Dropzone form submission needs to provide feedback in the event of failure.~~
+* Need the agent to verify that the plugin being run is what was uploaded. Need to store an MD5 Checksum or something.
 * Implement a JobHistory expiration / truncation plugin with configurable days
 * Authentication for web app
 * API Key protection for agents (allow local host to run agent without key)
