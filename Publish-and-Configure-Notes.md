@@ -9,13 +9,42 @@ Defining a port binding is done in the appsettings.json file with the Urls prope
 	{
 	  "Logging": {
 		"LogLevel": {
-		  "Default": "Information",
-		  "Microsoft.AspNetCore": "Warning"
+		  "Default": "Warning",
+		  "Microsoft.AspNetCore": "Information",
+		  "Microsoft.AspNetCore.Routing": "Warning",
+		  "Microsoft.AspNetCore.Mvc.Infrastructure": "Warning",
+		  "Microsoft.AspNetCore.Hosting.Diagnostics": "Warning",
+		  "KronoMata.Web": "Debug"
+		},
+		"Console": {
+		  "LogLevel": {
+			"Default": "Information",
+			"Microsoft.AspNetCore": "Information",
+			"Microsoft.AspNetCore.Routing": "Warning",
+			"Microsoft.AspNetCore.Mvc.Infrastructure": "Warning",
+			"Microsoft.AspNetCore.Hosting.Diagnostics": "Warning",
+			"KronoMata.Web": "Debug"
+		  },
+		  "FormatterName": "Simple",
+		  "FormatterOptions": {
+			"IncludeScopes": true,
+			"SingleLine": true,
+			"TimestampFormat": "HH:mm:ss "
+		  }
 		}
 	  },
 	  "Urls": "http://0.0.0.0:5002",
-	  "AllowedHosts": "*"
+	  "AllowedHosts": "*",
+	  "KronoMata": {
+		"SQLite": {
+		  "DatabaseRootPath": "Database",
+		  "DatabaseFileName": "KronoMata.db",
+		  "DatabaseOptions": "Pooling=True;Cache Size=4000;Page Size=1024;FailIfMissing=True;Journal Mode=Off;"
+		},
+		"PackageRoot": "PackageRoot"
+	  }
 	}
+
 ## Agent
 
 To publish a standalone executable from the command line in the root folder of the Agent project:
@@ -28,10 +57,22 @@ An API Url must be defined in appsettings.json to connect to the web server to f
 	  "Logging": {
 		"LogLevel": {
 		  "Default": "Debug"
+		},
+		"Console": {
+		  "LogLevel": {
+			"Default": "Debug"
+		  },
+		  "FormatterName": "Simple",
+		  "FormatterOptions": {
+			"IncludeScopes": true,
+			"SingleLine": true,
+			"TimestampFormat": "HH:mm:ss "
+		  }
 		}
 	  },
 	  "KronoMata": {
-		"APIRoot": "http://localhost:5002/api/"
+		"APIRoot": "http://localhost:5002/api/",
+		"PackageRoot" : "PackageRoot"
 	  }
 	}
 
