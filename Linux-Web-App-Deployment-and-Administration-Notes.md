@@ -54,16 +54,53 @@ bnickel@flash3r:~/KronoMata/Publish/Web$ dotnet KronoMata.Web.dll
 11:39:39 info: Microsoft.Hosting.Lifetime[0] Content root path: /home/bnickel/KronoMata/Publish/Web/
 ```
 
+5. If all looks good, you should be able to browse the the configured Url. 
 
-Systemd service example for web app:
+### Running as a Service
 
-    [Unit]
-    Description=KronoMata Web Application
+1. Create and edit a file named /etc/systemd/system/KronoMata.Web.service. KronoMata.Web will be the name of your service.
 
-    [Service]
-    WorkingDirectory=/path/to/KronoMata/Web
-    ExecStart=/usr/bin/dotnet /path/to/KronoMata/Web/KronoMata.Web.dll
-    SyslogIdentifier=KronoMataWeb
+```
+touch KronoMata.Web.service
+nano KronoMata.Web.service
+```
+```
+[Unit]
+Description=KronoMata Web Application
+After=network.target
 
-    [Install]
-    WantedBy=multi-user.target
+[Service]
+WorkingDirectory=/path/to/KronoMata/Web
+ExecStart=/usr/bin/dotnet /path/to/KronoMata/Web/KronoMata.Web.dll
+SyslogIdentifier=KronoMataWeb
+
+[Install]
+WantedBy=multi-user.target
+```
+
+
+2. Start the service and check it's status.
+
+```
+sudo systemctrl start KronoMata.Web
+sudo systemctrl status KronoMata.Web
+```
+
+3. Enable the service to start on reboot
+
+```
+sudo systemctrl enable KronoMata.Web
+```
+
+#### Adminitration Notes
+
+1. Stopping the service
+```
+sudo systemctrl stop KronoMata.Web
+```
+
+2. Viewing the last lines of logging for the service
+
+```
+sudo journalctl -e -u KronoMata.Web.service
+```
