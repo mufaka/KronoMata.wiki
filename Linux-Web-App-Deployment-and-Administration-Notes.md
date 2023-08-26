@@ -92,7 +92,7 @@ sudo systemctrl status KronoMata.Web
 sudo systemctrl enable KronoMata.Web
 ```
 
-#### Adminitration Notes
+#### Administration Notes
 
 1. Stopping the service
 ```
