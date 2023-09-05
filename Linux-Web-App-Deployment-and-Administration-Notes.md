@@ -20,7 +20,7 @@ Any Linux distribution that supports .NET 6 can run KronoMata. [Install .NET on 
 	"SQLite": {
 		"DatabaseRootPath": "Database",
 		"DatabaseFileName": "KronoMata.db",
-		"DatabaseOptions": "Pooling=True;Cache Size=4000;Page Size=1024;FailIfMissing=True;Journal Mode=Off;"
+		"DatabaseOptions": "Pooling=True;Cache Size=4000;Page Size=1024;FailIfMissing=True;Journal Mode=WAL;"
 	},
 	"PackageRoot": "PackageRoot"
 }
